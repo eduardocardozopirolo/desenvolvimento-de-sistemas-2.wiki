@@ -1,6 +1,7 @@
+# Diagrama
 ![image](https://github.com/user-attachments/assets/f9741f62-7481-4317-85f8-74630f9d1c77)
 
-Etapas de Modelagem
+# Etapas de Modelagem
 1. Definição das Entidades
 A modelagem iniciou com a identificação das entidades principais que são essenciais para o funcionamento da loja Zara. As entidades principais consideradas foram:
 
