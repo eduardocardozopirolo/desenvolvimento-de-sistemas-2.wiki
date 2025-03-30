@@ -6,7 +6,7 @@
 
 Versão | Data | Descrição | Autor
 -- | -- | -- | --
-1.0 | 30/03/2025 | Versão inicial do documento | [Seu Nome]
+1.0 | 30/03/2025 | Versão inicial do documento | Eduardo
 
 
 <hr>
