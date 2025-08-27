@@ -172,5 +172,8 @@ Evento disparador. Sistema de pagamento gera comprovante. Sistema de pagamento e
 
 Evento disparador. Sistema envia dados. Serviço de comunicação recebe dados. Serviço de comunicação envia status. Sistema recebe status. Sistema armazena resultado
 
+# Caso de uso completo/critico:
+
+<img width="361" height="444" alt="image" src="https://github.com/user-attachments/assets/20aa75af-70e6-4f25-8307-4a1d5c962c9b" />
 
 
