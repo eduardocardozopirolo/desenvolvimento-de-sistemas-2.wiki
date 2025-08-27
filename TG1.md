@@ -81,14 +81,16 @@ Integração → compatibilidade com OTAs, meios de pagamento e serviços de ter
 Suporte e manutenção → documentação clara, suporte eficiente e atualizações contínuas.
 
 # Atores e ações do sistema
-<img width="294" height="226" alt="image" src="https://github.com/user-attachments/assets/1d4dd92d-ddcd-406d-968b-b75d55f3cc32" />
 
-<img width="280" height="137" alt="image" src="https://github.com/user-attachments/assets/a5c6f9c6-bb0a-4a2e-847e-f49b1330a1c5" />
+<img width="291" height="254" alt="image" src="https://github.com/user-attachments/assets/6550f85c-dd62-41a8-9df9-9e2f9194953a" />
 
-<img width="316" height="133" alt="image" src="https://github.com/user-attachments/assets/909ab594-1fda-4281-9b3f-a5788738b4b2" />
+<img width="274" height="128" alt="image" src="https://github.com/user-attachments/assets/89c1a7ae-cac2-4c9d-a361-0ea8532bb0c2" />
 
-<img width="263" height="99" alt="image" src="https://github.com/user-attachments/assets/e5e8fb4e-6816-49ec-b070-d9bc62b40c02" />
+<img width="315" height="89" alt="image" src="https://github.com/user-attachments/assets/51d32366-3b48-46ef-a8e5-abb6bfe75c82" />
 
-<img width="297" height="123" alt="image" src="https://github.com/user-attachments/assets/c16e91a2-df10-4aa3-b24b-43fb5b59e5a0" />
+<img width="262" height="98" alt="image" src="https://github.com/user-attachments/assets/c983f4bc-093d-478e-94e6-a5343f5a8eb2" />
 
-<img width="266" height="93" alt="image" src="https://github.com/user-attachments/assets/18003599-cbf0-4250-8964-61185ef7555d" />
+<img width="285" height="100" alt="image" src="https://github.com/user-attachments/assets/47ac0fba-8f40-4573-a03d-a1f50e2f3a44" />
+
+<img width="268" height="63" alt="image" src="https://github.com/user-attachments/assets/59bc190d-e62f-462d-a500-e7b895245848" />
+
