@@ -176,4 +176,5 @@ Evento disparador. Sistema envia dados. Serviço de comunicação recebe dados. 
 
 <img width="361" height="444" alt="image" src="https://github.com/user-attachments/assets/20aa75af-70e6-4f25-8307-4a1d5c962c9b" />
 
+<img width="438" height="437" alt="image" src="https://github.com/user-attachments/assets/fedaa8a4-83f8-4612-9ee2-85efebd1e76e" />
 
