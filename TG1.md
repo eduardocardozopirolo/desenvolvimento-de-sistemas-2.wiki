@@ -94,3 +94,76 @@ Suporte e manutenção → documentação clara, suporte eficiente e atualizaç�
 
 <img width="268" height="63" alt="image" src="https://github.com/user-attachments/assets/59bc190d-e62f-462d-a500-e7b895245848" />
 
+# Casos de uso resumidos:
+
+### Editar apartamento (Proprietário):
+
+Proprietário faz login. Sistema autentica proprietário. Proprietário escolhe uma unidade. Sistema mostra as informações da unidade. Proprietário edita informações. Sistema salva alterações
+
+### Cadastrar apartamentos (Proprietário):
+
+Proprietário faz login. Sistema autentica proprietário. Proprietário acessa a área de cadastro de apartamentos. Sistema mostra a área de cadastro de apartamentos. Proprietário cadastra a unidade. Sistema armazena alterações
+
+### Consultar reservas e calendário (Proprietário):
+
+Proprietário faz login. Sistema autentica proprietário. Proprietário acessa a área de calendário. sistema mostra a área de calendário.
+ 
+### Confirmar e cancelar reservas (Proprietário):
+
+Proprietário faz login. Sistema autentica proprietário. Proprietário acessa a área de reservas. Sistema mostra a área de reservas. Proprietário faz alterações. Sistema armazena resultado
+
+### Emitir relatórios (Proprietário):
+
+Proprietário faz login. Sistema autentica proprietário. Proprietário acessa a área de relatórios. sistema mostra a área de relatórios. Proprietário emite relatório. Sistema envia relatório
+
+### Delegar tarefas (Proprietário):
+
+Proprietário faz login. Sistema autentica proprietário. Proprietário acessa a área de tarefas. Sistema mostra a área de tarefas. Proprietário delega funções. sistema armazena resultado
+
+### Configurar integrações (Proprietário):
+
+Proprietário faz login. Sistema autentica proprietário. Proprietário acessa a área de integrações. Sistema mostra a área de integrações. Proprietário faz configurações. sistema armazena resultado
+
+### Receber tarefa (Equipe de apoio):
+
+Equipe faz login. Sistema autentica equipe. Equipe acessa a área de tarefas. Sistema mostra as tarefas
+
+### Confirmar execução tarefa (Equipe de apoio):
+
+Equipe faz login. Sistema autentica equipe. Equipe acessa área de tarefas. Sistema mostra área de tarefas. Equipe registra execução de tarefa. Sistema armazena resultado. Sistema envia resultado para Proprietário
+
+### Reportar problema (Equipe de apoio):
+
+Equipe faz login. Sistema autentica equipe. Equipe acessa área de reportar problema. Sistema mostra área de reportar problema. Equipe registra problema. Sistema armazena resultado
+
+
+### Realizar check-in (Hóspede):
+
+Hospede realiza check-in. Sistema envia formulário. Hóspede preenche formulário. Sistema armazena resultado. Sistema envia informações do hospede para o condomínio. sistema envia status do check-in para hóspede. sistema envia status do check-in para proprietário 
+
+### Avaliar (Hóspede):
+
+Hospede faz check-out. Sistema envia formulário de avaliação. Hospede preenche formulário. sistema armazena resultado.
+
+### Enviar reservas (OTAs):
+
+Evento disparador. OTAs enviam reservas. Sistema recebe informações. Sistema armazena resultado
+
+### Receber alterações do PMS (OTAs):
+
+Evento disparador. Sistema envia alterações. OTAs recebem alterações
+
+### Processar cobranças (Sistema de pagamento):
+
+Hospede faz uma reserva. Sistema armazena resultado. Sistema envia informações. Provedor recebe informações. Provedor envia status. Sistema recebe status. Sistema armazena resultado
+
+### Gerar comprovante (Sistema de pagamento):
+
+Evento disparador. Sistema de pagamento gera comprovante. Sistema de pagamento envia comprovante. Sistema recebe comprovante. Sistema armazena resultado
+
+### Enviar mensagens (Serviço de comunicação):
+
+Evento disparador. Sistema envia dados. Serviço de comunicação recebe dados. Serviço de comunicação envia status. Sistema recebe status. Sistema armazena resultado
+
+
+
