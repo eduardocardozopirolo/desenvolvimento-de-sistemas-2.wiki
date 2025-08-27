@@ -79,3 +79,16 @@ Escalabilidade → suportar crescimento de imóveis/usuários sem perda de perfo
 Integração → compatibilidade com OTAs, meios de pagamento e serviços de terceiros.
 
 Suporte e manutenção → documentação clara, suporte eficiente e atualizações contínuas.
+
+# Atores e ações do sistema
+<img width="294" height="226" alt="image" src="https://github.com/user-attachments/assets/1d4dd92d-ddcd-406d-968b-b75d55f3cc32" />
+
+<img width="280" height="137" alt="image" src="https://github.com/user-attachments/assets/a5c6f9c6-bb0a-4a2e-847e-f49b1330a1c5" />
+
+<img width="316" height="133" alt="image" src="https://github.com/user-attachments/assets/909ab594-1fda-4281-9b3f-a5788738b4b2" />
+
+<img width="263" height="99" alt="image" src="https://github.com/user-attachments/assets/e5e8fb4e-6816-49ec-b070-d9bc62b40c02" />
+
+<img width="297" height="123" alt="image" src="https://github.com/user-attachments/assets/c16e91a2-df10-4aa3-b24b-43fb5b59e5a0" />
+
+<img width="266" height="93" alt="image" src="https://github.com/user-attachments/assets/18003599-cbf0-4250-8964-61185ef7555d" />
