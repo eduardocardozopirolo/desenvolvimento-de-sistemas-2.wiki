@@ -82,9 +82,9 @@ Suporte e manutenção → documentação clara, suporte eficiente e atualizaç�
 
 # Atores e ações do sistema
 
-<img width="291" height="254" alt="image" src="https://github.com/user-attachments/assets/6550f85c-dd62-41a8-9df9-9e2f9194953a" />
+<img width="295" height="281" alt="image" src="https://github.com/user-attachments/assets/f93fd375-72f5-493a-94c1-07cb03e717d2" />
 
-<img width="274" height="128" alt="image" src="https://github.com/user-attachments/assets/89c1a7ae-cac2-4c9d-a361-0ea8532bb0c2" />
+<img width="272" height="162" alt="image" src="https://github.com/user-attachments/assets/23391890-49c4-42db-bdf2-f905aa53af5e" />
 
 <img width="315" height="89" alt="image" src="https://github.com/user-attachments/assets/51d32366-3b48-46ef-a8e5-abb6bfe75c82" />
 
@@ -96,46 +96,53 @@ Suporte e manutenção → documentação clara, suporte eficiente e atualizaç�
 
 # Casos de uso resumidos:
 
+### Login (Proprietário):
+
+Proprietário faz login. Sistema autentica proprietário.
+
 ### Editar apartamento (Proprietário):
 
-Proprietário faz login. Sistema autentica proprietário. Proprietário escolhe uma unidade. Sistema mostra as informações da unidade. Proprietário edita informações. Sistema salva alterações
+Proprietário escolhe uma unidade. Sistema mostra as informações da unidade. Proprietário edita informações. Sistema salva alterações
 
 ### Cadastrar apartamentos (Proprietário):
 
-Proprietário faz login. Sistema autentica proprietário. Proprietário acessa a área de cadastro de apartamentos. Sistema mostra a área de cadastro de apartamentos. Proprietário cadastra a unidade. Sistema armazena alterações
+Proprietário acessa a área de cadastro de apartamentos. Sistema mostra a área de cadastro de apartamentos. Proprietário cadastra a unidade. Sistema armazena alterações
 
 ### Consultar reservas e calendário (Proprietário):
 
-Proprietário faz login. Sistema autentica proprietário. Proprietário acessa a área de calendário. sistema mostra a área de calendário.
+Proprietário acessa a área de calendário. sistema mostra a área de calendário.
  
 ### Confirmar e cancelar reservas (Proprietário):
 
-Proprietário faz login. Sistema autentica proprietário. Proprietário acessa a área de reservas. Sistema mostra a área de reservas. Proprietário faz alterações. Sistema armazena resultado
+Proprietário acessa a área de reservas. Sistema mostra a área de reservas. Proprietário faz alterações. Sistema armazena resultado
 
 ### Emitir relatórios (Proprietário):
 
-Proprietário faz login. Sistema autentica proprietário. Proprietário acessa a área de relatórios. sistema mostra a área de relatórios. Proprietário emite relatório. Sistema envia relatório
+Proprietário acessa a área de relatórios. sistema mostra a área de relatórios. Proprietário emite relatório. Sistema envia relatório
 
 ### Delegar tarefas (Proprietário):
 
-Proprietário faz login. Sistema autentica proprietário. Proprietário acessa a área de tarefas. Sistema mostra a área de tarefas. Proprietário delega funções. sistema armazena resultado
+Proprietário acessa a área de tarefas. Sistema mostra a área de tarefas. Proprietário delega funções. sistema armazena resultado
 
 ### Configurar integrações (Proprietário):
 
-Proprietário faz login. Sistema autentica proprietário. Proprietário acessa a área de integrações. Sistema mostra a área de integrações. Proprietário faz configurações. sistema armazena resultado
+Proprietário acessa a área de integrações. Sistema mostra a área de integrações. Proprietário faz configurações. sistema armazena resultado
+
+### Login (Equipe de apoio):
+
+Equipe faz login. Sistema autentica equipe. 
 
 ### Receber tarefa (Equipe de apoio):
 
-Equipe faz login. Sistema autentica equipe. Equipe acessa a área de tarefas. Sistema mostra as tarefas
+Equipe acessa a área de tarefas. Sistema mostra as tarefas
 
 ### Confirmar execução tarefa (Equipe de apoio):
 
-Equipe faz login. Sistema autentica equipe. Equipe acessa área de tarefas. Sistema mostra área de tarefas. Equipe registra execução de tarefa. Sistema armazena resultado. Sistema envia resultado para Proprietário
+Equipe acessa área de tarefas. Sistema mostra área de tarefas. Equipe registra execução de tarefa. Sistema armazena resultado. Sistema envia resultado para Proprietário
 
 ### Reportar problema (Equipe de apoio):
 
-Equipe faz login. Sistema autentica equipe. Equipe acessa área de reportar problema. Sistema mostra área de reportar problema. Equipe registra problema. Sistema armazena resultado
-
+Equipe acessa área de reportar problema. Sistema mostra área de reportar problema. Equipe registra problema. Sistema armazena resultado
 
 ### Realizar check-in (Hóspede):
 
