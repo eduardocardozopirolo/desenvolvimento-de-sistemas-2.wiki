@@ -2,20 +2,8 @@
 
 <img width="760" height="603" alt="image" src="https://github.com/user-attachments/assets/bab20c96-22a3-4f14-be6a-665d0798fabd" />
 
-# Preciso concertar:
-
-explicar o wireframe
-
 ## Explicação
-<p>
-As classes:
-- Proprietário
-- Equipe de apoio
-- Pagamento
-- hospede
-- check-in
-foram criadas apartir dos agentes do caso de uso
-</p>
+Todas as classes, métodos e atributos foram criados apartir do caso de uso resumido e do diagrama de caso de uso mostrados no TG1
 
 # Wireframe
 <img width="866" height="340" alt="image" src="https://github.com/user-attachments/assets/5920c5be-7302-47a3-94f0-d1d9c12b342b" />
