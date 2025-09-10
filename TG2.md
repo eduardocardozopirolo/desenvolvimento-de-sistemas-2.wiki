@@ -2,6 +2,9 @@
 
 <img width="691" height="442" alt="image" src="https://github.com/user-attachments/assets/64637ad8-ceb4-4288-b2bf-049d321de120" />
 
+# Preciso concertar:
+n deve ser substituido por *
+
 ## Explicação
 <p>
 As classes:
