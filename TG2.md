@@ -4,6 +4,8 @@
 
 # Preciso concertar:
 n deve ser substituido por *
+incluir uma classe agenda
+explicar o wireframe
 
 ## Explicação
 <p>
