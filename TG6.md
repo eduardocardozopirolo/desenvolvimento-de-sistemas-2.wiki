@@ -47,8 +47,8 @@ Pacotes:
 - DAOProprietario
 
 Relações entre Pacotes
-• 	Apresentação → Aplicação: Interfaces chamam serviços.
-• 	Aplicação → Negócios: Serviços manipulam entidades e regras.
-• 	Negócios → Persistência: Entidades são armazenadas e recuperadas via repositórios.
+- Apresentação → Aplicação: Interfaces chamam serviços.
+- Aplicação → Negócios: Serviços manipulam entidades e regras.
+- Negócios → Persistência: Entidades são armazenadas e recuperadas via repositórios.
 
 
