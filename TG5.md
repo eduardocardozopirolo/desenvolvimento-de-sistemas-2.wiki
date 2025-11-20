@@ -1,6 +1,6 @@
 # Diagrama de componentes
 
-<img width="1412" height="1020" alt="image" src="https://github.com/user-attachments/assets/8f688a3d-ab02-4b7f-88bb-9284c3b8a247" />
+<img width="1586" height="788" alt="image" src="https://github.com/user-attachments/assets/34e6ad87-bd5d-43b7-bdf0-58cc58f31070" />
 
 Motivo:
 
